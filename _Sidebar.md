@@ -1,1 +1,1 @@
-:)
+We recommend reading this wiki in order of the chapters. Thank you!
