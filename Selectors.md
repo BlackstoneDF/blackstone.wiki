@@ -34,6 +34,7 @@ event player.onJoin {
 ```
 
 ## Selection
+**Warning: This feature is not implemented yet!**
 This allows you to use the current selection. You will have to specify what action you're doing, though.
 Example:
 ```
