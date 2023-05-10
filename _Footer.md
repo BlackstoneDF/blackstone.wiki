@@ -1,1 +1,1 @@
-Test footer
+If you need any extra help, feel free to ask in the [Blackstone discord](https://discord.gg/c7qzkNAURV)!
