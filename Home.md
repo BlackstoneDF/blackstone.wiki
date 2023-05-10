@@ -1,3 +1,7 @@
 Welcome to the official Blackstone wiki!
 
-## Table of Contents
+## Progress Checklist
+- [x] Selectors
+- [ ] Actions
+- [ ] If Statements
+- [ ] Events
